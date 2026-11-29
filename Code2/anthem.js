@@ -2140,5 +2140,177 @@ Ju gbogbo re, Oun je t'emi.`
             lyrics: `Amin.`
         }
     ]
+},
+
+// HYMN 718 — ENGLISH
+{
+    name: "718",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `FOLLOW ME 8.8.8.9.D.
+
+Take up His cross, and follow me.
+Matt. 16:24
+
+I can hear my Saviour calling`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `I can hear my Saviour calling,
+I can hear my Saviour calling,
+I can hear my Saviour calling,
+Take thy cross, and follow, follow me.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Where He leads me I will follow,
+Where He leads me I will follow,
+Where He leads me I will follow,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `I'll go with Him thro' the garden,
+I'll go with Him thro' the garden,
+I'll go with Him thro' the garden,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Where He leads me I will follow,
+Where He leads me I will follow,
+Where He leads me I will follow,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `I'll go with Him thro' the judgment,
+I'll go with Him thro' the judgment,
+I'll go with Him thro' the judgment,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Where He leads me I will follow,
+Where He leads me I will follow,
+Where He leads me I will follow,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `He will give me grace and glory,
+He will give me grace and glory,
+He will give me grace and glory,
+And go with me, with me, all the way.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Where He leads me I will follow,
+Where He leads me I will follow,
+Where He leads me I will follow,
+I'll go with Him, with Him, all the way.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 718 — YORUBA
+{
+    name: "718",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `8.8.8.9.D.
+
+Gbe agbelebu re ki o si ma to mi lehin.
+Mat. 16:24
+
+Mo gbo Olugbala mi npe`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Mo gbo Olugbala mi npe,
+Mo gbo Olugbala mi npe;
+Mo gbo Olugbala mi npe,
+"Gb'agbelebu re si te le mi".`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Em'o ba koja ogba ni;
+Em'o ba koja ogba ni,
+Em'o ba koja ogba ni,
+Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Em'o ba koja idajo,
+Em'o ba koja idajo;
+Em'o ba koja idajo;
+Emi o tele; tele titi lae.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Y'o fun mi l'ore at'ogo,
+Y'o fun mi l'ore at'ogo;
+Y'o fun mi l'ore at'ogo;
+Y'o je t'emi t'emi titi lae.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Ona t'O la l'emi o rin,
+Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
 }
 ];
