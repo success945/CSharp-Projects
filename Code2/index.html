@@ -290,6 +290,29 @@
     border-radius: 7px;
     font-size: 16px;
     }
+
+        #customTextSection {
+            margin-top: 30px;
+            padding: 16px;
+            background: #22262d;
+            border: 1px solid #343a44;
+            border-radius: 10px;
+        }
+        #customTextSection h2 { margin-top: 0; }
+        #customText {
+            width: 100%;
+            min-height: 130px;
+            resize: vertical;
+            padding: 12px;
+            font: inherit;
+            color: white;
+            background: #0e1013;
+            border: 1px solid #555;
+            border-radius: 8px;
+        }
+        #customTextDisplay { background: white; color: black; }
+        #customTextClear { background: #444; color: white; }
+        #customTextStatus { color: #bbb; font-size: 14px; }
     </style>
 </head>
 
@@ -341,6 +364,16 @@
 
     <div id="anthemResults"></div>
 
+</section>
+
+<section id="customTextSection">
+    <h2><label for="customText">Custom Text</label></h2>
+    <textarea id="customText" placeholder="Type or paste text to display..."></textarea>
+    <div class="buttons">
+        <button id="customTextClear" type="button">Clear</button>
+        <button id="customTextDisplay" type="button">DISPLAY</button>
+    </div>
+    <p id="customTextStatus" role="status" aria-live="polite"></p>
 </section>
 
 </div>
@@ -404,6 +437,28 @@
     displayMode.addEventListener("change", function () {
         localStorage.setItem("churchDisplayMode", displayMode.value);
     });
+    </script>
+
+    <script>
+    (() => {
+        const input = document.getElementById("customText");
+        const status = document.getElementById("customTextStatus");
+        document.getElementById("customTextDisplay").addEventListener("click", () => {
+            const value = input.value.trim();
+            if (!value) {
+                status.textContent = "Enter text to display.";
+                return;
+            }
+            localStorage.setItem("churchDisplayTitle", "");
+            localStorage.setItem("churchDisplayLyrics", value);
+            status.textContent = "Text selected for display.";
+        });
+        document.getElementById("customTextClear").addEventListener("click", () => {
+            input.value = "";
+            status.textContent = "";
+            input.focus();
+        });
+    })();
     </script>
     <script src="sync.js"></script>
 </body>
