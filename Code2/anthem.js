@@ -2206,6 +2206,11 @@ I'll go with Him, with Him, all the way.`
         },
 
         {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
             title: "Verse 4",
             lyrics: `He will give me grace and glory,
 He will give me grace and glory,
@@ -2289,6 +2294,11 @@ Emi o tele; tele titi lae.`
 Ona t'O la l'emi o rin,
 Ona t'O la l'emi o rin,
 Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
         },
 
         {
