@@ -1419,6 +1419,992 @@ Olorun Olotito.`
 },
 
     // ==========================================
+// HYMN 150 — ENGLISH
+{
+    name: "150",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `REGENT SQ. 8.7.8.7.4.7
+We are come to worship Him.
+Matt. 2:2
+
+Angels from the realms of glory`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Angels from the realms of glory;
+Wing your flight o'er all the earth;
+Ye, who sang creation's story,
+Now proclaim Messiah's birth.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Come and worship, Come and worship,
+Worship Christ the new-born King.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Shepherds in the field abiding,
+Watching o'er your flocks by night,
+God with man is now residing,
+Yonder shines the infant light;`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Come and worship, Come and worship,
+Worship Christ the new-born King.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Sages, leave your contemplations;
+Brighter visions beam afar,
+Seek the great Desire of nations,
+Ye have seen His natal star,`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Come and worship, Come and worship,
+Worship Christ the new-born King.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Saints, before the altar bending;
+Watching long with hope and fear,
+Suddenly the Lord, descending,
+In His temple shall appear,`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Come and worship, Come and worship,
+Worship Christ the new-born King.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `All creation, join in praising,
+God the Father, Spirit, Son,
+Evermore your voices raising
+To th'Eternal Three in One.`
+        },
+
+        {
+            title: "Chorus 5",
+            lyrics: `Come and worship, Come and worship,
+Worship Christ the new-born King.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 150 — YORUBA
+{
+    name: "150",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `8.7.8.7.4.7.
+Awa si wa lati fori bale fun. Mat. 2:2
+
+Eyin angel' l'orun ogo`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Eyin angel' l'orun ogo,
+To yi gbogbo aye ka;
+E ti korin dida aye,
+E so t'ibi Mesaiah.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `E wa josin,
+Fun Kristi Oba titun.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Eyin Oluso-agutan,
+Ti nso eran yin l'oru,
+Imanueli wa ti de,
+Irawo Omo na ntan.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `E wa josin,
+Fun Kristi Oba titun.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Amoye, f'ero yin sile,
+Wo 'ran didan lokere!
+Wa 'reti nla orile' de,
+E ti ri irawo Re.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `E wa josin,
+Fun Kristi Oba titun.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Onigbagbo ti nteriba,
+Ni 'beru, at'ireti,
+L'ojiji l'Oluwa o de;
+Ti yoo mu yin re 'le.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `E wa josin,
+Fun Kristi Oba titun.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `A nwo b'om'owo nisi'yi,
+Y'o gba ite Baba Re,
+Ao ko gbogb' aye s'odo Re,
+Gbogb' ekun yo wole fun.`
+        },
+
+        {
+            title: "Chorus 5",
+            lyrics: `E wa josin,
+Fun Kristi Oba titun.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 151 — ENGLISH
+{
+    name: "151",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `MENDELSSOHN 7.7.7.7.7.7.7.7.7.7.
+For unto us a child is born, unto us a son is given.
+Isa. 9:6
+
+Hark! The herald-angels sing`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Hark! The herald-angels sing;
+Glory to the new-born King,
+Peace on earth, and mercy mild,
+God and sinners reconciled,
+Joyful, all ye nations, rise,
+Join the triumph of the skies,
+With the angelic host proclaim,
+Christ is born in Bethlehem;`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Hark! The herald-angels sing,
+Glory to the new-born King.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Christ, by highest heav'n ador'd,
+Christ, the everlasting Lord;
+Late in time behold Him come,
+Offspring of a virgin's womb!
+Veiled in flesh the Godhead see;
+Hail the incarnate Deity!
+Pleas'd as Man with man to dwell,
+Jesus, our Immanuel.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Hark! The herald-angels sing,
+Glory to the new-born King.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Hail the heav'n-born Prince of Peace!
+Hail the Sun of Righteousness!
+Light and life to all He brings,
+Risen with healing in His wings,
+Mild He lays His glory by,
+Born that man no more may die,
+Born to raise the sons of earth,
+Born to give them second birth.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Hark! The herald-angels sing,
+Glory to the new-born King.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Come, Desire of nations, come,
+Fix in us Thy humble home,
+Rise, the woman's conquering Seed,
+Bruise in us the serpent's head;
+Adam's likeness now efface,
+Stamp Thine image in its place,
+Second Adam from above,
+Reinstate us in thy love.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Hark! The herald-angels sing,
+Glory to the new-born King.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 151 — YORUBA
+{
+    name: "151",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `7.7.7.7.7.7.7.7.7.7.
+Nitori a bi Omo kan fun wa, a fi Omo kunrin kan fun wa. Isa. 9:6.
+
+Gbo eda orun nkorin`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Gbo eda orun nkorin,
+Ogo fun Oba t'a bi,
+Alafia l'aye yi,
+Olorun ba wa laja,
+Gbogbo eda nde l'ayo,
+E gberin, at'oke wa,
+Kede pel'angeli pe;
+A bi Kristi ni Betlehem'.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Gbo Eda orun nkorin,
+Ogo fun Oba t'a bi.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Kristi t'a nyin l'ogo l'orun,
+Kristi Oluwa titi lae,
+Ni igbeyin, wo, o de,
+Omo inu wundia!
+W'Olorun di eniyan!
+Olorun di eniyan,
+O dun mi k'o b'eeyan gbe,
+Jesu, Imanuel' wa.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Gbo Eda orun nkorin,
+Ogo fun Oba t'a bi.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Wo, Alade alafia!
+Wo o, orun ododo!
+O mu 'mole iye wa,
+'Lera mbe li apa re,
+O bo 'go re s'apakan,
+A bi k'eniyan ma ku;
+A bi ko gb'eniyan ro,
+A bi k'o le tun won bi.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Gbo Eda orun nkorin,
+Ogo fun Oba t'a bi.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Wa 'reti oril'ede,
+F'okan wa se 'bugbe Re,
+Nde, Iru Omo 'birin,
+Segun esu ninu wa,
+Pa aworan Adam re,
+F'aworan Re dipo re,
+Adam' 'keji lat'oke,
+Gba wa pada s'ife re.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Gbo Eda orun nkorin,
+Ogo fun Oba t'a bi.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 152 — ENGLISH
+{
+    name: "152",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `ANTIOCH C. M.
+The Lord reigneth.
+Ps. 97:1
+
+Joy to the world! The Lord is come`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Joy to the world! The Lord is come;
+Let earth receive her King;
+Let every heart prepare Him room,
+And heaven and nature sing,
+And heaven and nature sing,
+And heav'n, and heav'n and nature sing.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Joy to the earth! The Saviour reigns;
+Let men their songs employ;
+While fields and floods, rocks, hills and plains;
+Repeat the sounding joy,
+Repeat the sounding joy,
+Repeat, repeat the sounding joy,`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `No more let sins and sorrows grow,
+Nor thorns infest the ground;
+He comes to make His blessings flow;
+Far as the curse is found,
+Far as the curse is found,
+Far as, far as the curse is found.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `He rules the world with truth and grace,
+And makes the nations prove;
+The glories of His righteousness;
+And wonders of His love,
+And wonders of His love,
+And wonders, and wonders of His love.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 152 — YORUBA
+{
+    name: "152",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `C.M.
+Oluwa joba OD 97:1.
+
+Ayo b'aye! Oluwa de`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Ayo b'aye! Oluwa de,
+K'aye gba Oba re?
+Ki gbogbo okan mura de,
+K'aye korin s'oke.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Ayo b'aye! Jesu joba,
+E je k'a ho fayo,
+Gbogbo igbe, omi, oke,
+Won ngberin ayo na.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `K'ese on 'yonu pin l'aye,
+K'egun ye hu n'ile,
+O de lati mu 'bukun san,
+De 'bi t'egun gbe wa.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `O foto at'ife joba,
+O je k'orile'de,
+Mo, ododo ijoba Re,
+At'ife 'yanu Re.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 154 — ENGLISH
+{
+    name: "154",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `ADESTE FIDELIS 6.6.10.5.6.and Ref.
+Let us now go even unto Bethlehem.
+Luk. 2:15
+
+O come, all ye faithful`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `O come, all ye faithful,
+Joyful and triumphant,
+Come ye, O come ye to Bethlehem;
+Come and behold Him;
+Born the King of angels.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `O come let us adore Him,
+O come let us adore Him,
+O come let us adore Him,
+Christ the Lord.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `True God of true God,
+Light of Light eternal,
+Lo! He abhors not the Virgin's womb,
+Son of the Father,
+Begotten, not created.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `O come let us adore Him,
+O come let us adore Him,
+O come let us adore Him,
+Christ the Lord.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Sing choirs of angels,
+Sing in exultation,
+Sing, all ye citizens of heav'n above,
+Glory to God,
+In the highest.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `O come let us adore Him,
+O come let us adore Him,
+O come let us adore Him,
+Christ the Lord.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Yea, Lord, we greet Thee,
+Born this happy morning,
+Jesus, to Thee be glory given,
+Word of the Father,
+Now in flesh appearing.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `O come let us adore Him,
+O come let us adore Him,
+O come let us adore Him,
+Christ the Lord.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 154 — YORUBA
+{
+    name: "154",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `6.6.10.5.6. & Ref.
+Eje ki a lo tara si Bethlehem. Lk. 2:15.
+
+Wa eyin olooto`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Wa eyin olooto!
+L'ayo at'isegun,
+Wa ka lo, wa ka lo si Betlehem
+Wa kalo wo o,
+Oba awon Angel'.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `E wa kalo juba Re,
+E wa kalo juba Re,
+E wa kalo juba Kristi Oluwa.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Olodumare ni,
+Imole ododo,
+Ko si korira inu wundia;
+Olorun papa,
+Ti a bi, t'a ko da!`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `E wa kalo juba Re,
+E wa kalo juba Re,
+E wa kalo juba Kristi Oluwa.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Angeli, e korin,
+Korin itoye Re!
+Ki gbogbo eda Orun si gberin,
+Ogo f'Olorun,
+L'oke orun lohun!`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `E wa kalo juba Re,
+E wa kalo juba Re,
+E wa kalo juba Kristi Oluwa.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Nitoto a wole,
+F'Oba t'a bi loni,
+Jesu Iwo li awa nf ogo fun!
+'Wo Omo Baba,
+T'o gbe ara wa wo!`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `E wa kalo juba Re,
+E wa kalo juba Re,
+E wa kalo juba Kristi Oluwa.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 157 — ENGLISH
+{
+    name: "157",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `WINCHESTER OLD C.M
+For unto you is born this day in the city of David a Saviour, which is Christ the Lord.
+Luk. 2:11
+
+While shepherds watch'd their flocks by night`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `While shepherds watch'd their flocks by night,
+All seated on the ground,
+The angel of the Lord came down,
+And glory shone around.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `"Fear not," said he; for mighty dread;
+Had seized their troubled mind;
+Glad tidings of great joy I bring,
+To you and all mankind.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `To you, in David's town, this day,
+Is born of David's line;
+The Saviour, who is Christ the Lord;
+And this shall be the sign.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `The heav'nly Babe you there shall find;
+To human view display'd;
+All meanly wrapp'd in swathing bands,
+And in a manger laid.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Thus spake the seraph; and forthwith,
+Appear'd a shining throng;
+Of angels, praising God, and thus,
+Address'd their joyful song.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `All glory be to God on high,
+And to the earth be peace;
+Goodwill henceforth from heav'n to men,
+Begin, and never cease.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 157 — YORUBA
+{
+    name: "157",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `C.M.
+Nitori a bi Olugbala fun yin loni ni ilu Dafidi, ti ise Kristi Oluwa. Lk. 2:11.
+
+Bi awon Olus'agutan`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Bi awon Olus'agutan,
+Ti ns'agbo won l'oru;
+Angel' Oluwa sokale,
+Ogo ran yin won ka.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Eru ba won pupo, sugbon,
+O ni E ma beru,
+Ihin ayo ni mo mu wa
+Fun yin at'araye,`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Fun yin n'ilu Dafid', loni,
+N'idile Dafidi,
+A bi Olugbala ti se
+Kristi, Oluwa wa;`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Eyi ni y'o j'ami-Eyin,
+O ri om-owo na,
+A fi oja we, a si te,
+Si ibuje eran.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Bi angel' na ti soro tan,
+Opo awon angel',
+Fo de, won si nyin Olorun,
+Won nkorin ayo pe.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Ogo ni f'Olorun loke,
+Alafia l'aye,
+K'ife 'nurere s'eniyan,
+Bere, laini opin.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 168 — ENGLISH
+{
+    name: "168",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `EPHRAIM 7.7.7.7.
+Glory to God in the highest.
+Luk. 2:14
+
+Songs of praise the angels sang`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Songs of praise the angels sang,
+Heav'n with alleluias rang,
+When creation was begun,
+When God spake, and it was done.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Songs of praise awoke the morn,
+When the Prince of Peace was born;
+Songs of praise arose when he;
+Captive led captivity.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Heav'n and earth must pass away,
+Songs of praise shall crown that day;
+God will make new heav'ns, new earth:
+Songs of praise shall hail their birth.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `And can man alone be dumb,
+Till that glorious Kingdom come?
+No! the Church delights to raise;
+Psalms, and hymns and songs of praise.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Saints below, with heart and voice,
+Still in songs of praise rejoice,
+Learning here, by faith and love,
+Songs of praise to sing above.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Borne upon their latest breath,
+Songs of praise shall conquer death;
+Then, amidst eternal joy,
+Songs of praise their pow'rs employ.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 168 — YORUBA
+{
+    name: "168",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `7.7.7.7.
+Ogo ni fun Olorun loke Orun. Lk. 2:14.
+
+Gba Jehofa da aye`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Gba Jehofa da aye,
+'Gbat' o soro t'o.si se,
+Awon Angeli nkorin,
+Aleluya gb'orun kan.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Orin 'yin l'a ko l'oro
+Gbat' a bi Olugbala;
+Orin'yin ni asi ko,
+Nigbat' o digbekun lo.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Gbat' aye y'o koja lo,
+Iyin o gb'ojo na kan;
+'Gbat' a o d'aye titun,
+Orin iyin l'a o ko.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Awa o ha dake bi
+Titi joba na o de?
+Beko! Ijo o ma ko
+Orin mimo at'iyin.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Eniyan mimo l'aye,
+Nf'ayo korin iyin na;
+Nipa 'gbagbo ni won nko,
+Bi won o ti ko l'oke.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Nigba emi o ba pin,
+Orin ni o segun 'ku;
+Ninu ayo ailopin,
+Won o ma korin titi.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
 // HYMN 242 — ENGLISH
 // ==========================================
 
@@ -2142,6 +3128,178 @@ Ju gbogbo re, Oun je t'emi.`
     ]
 },
 
+// HYMN 527 — ENGLISH
+{
+    name: "527",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `IRBY 8.7.8.7.7.7.
+Jesus was born in Bethlehem of Judea.
+Matt. 2:1
+
+Once in royal David's city`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Once in royal David's city;
+Stood a lowly cattle-shed,
+Where a mother laid her baby;
+In a manger for His bed,
+Mary was that mother mild,
+Jesus Christ her little child.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `He came down to earth from heaven;
+Who is God and Lord of all,
+And His shelter was a stable,
+And His cradle was a stall,
+With the poor, and mean, and lowly;
+Lived on earth our Saviour holy.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `And through all His wondrous childhood;
+He would honour and obey,
+Love, and watch the lowly maiden,
+In whose gentle arms He lay;
+Christian children all must be;
+Mild, obedient, good as He.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `For He is our childhood's pattern;
+Day by day like us He grew;
+He was little, weak, and helpless;
+Tears and smiles like us He knew;
+And He feeleth for our sadness,
+And He shareth in our gladness.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `And our eyes at last shall see Him,
+Through His own redeeming love;
+For that child so dear and gentle,
+Is our Lord in heaven above;
+And He leads His children on;
+To the place where He is gone.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Not in that poor lowly stable,
+With the oxen standing by,
+We shall see Him; but in Heaven,
+Set at God's right hand on high;
+When like stars His children crown'd,
+All in white shall wait around.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 527 — YORUBA
+{
+    name: "527",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `8.7.8.7.7.7.
+A si bi Jesu ni Betlehemu ti Judea.
+Mat. 2:1.
+
+Nigba kan ni Betlehemu`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Nigba kan ni Betlehemu,
+Ile kekere kan wa,
+Nib' iya kan te 'mo re si,
+Lori ibuje eran;
+Maria n'iya omo na,
+Jesu Krist si l'omo na.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `O t'orun wa s'ode aye,
+On l'Olorun Oluwa;
+O f'ile eran se ile,
+'Buje eran fun 'busun;
+Lodo awon otosi,
+Ni Jesu gbe li aye.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Ni gbogbo igba ewe Re,
+O ngboran, O si mb'ola;
+O feran, O si nteriba,
+Fun iya ti ntoju Re!
+O ye ki gbogb' omode;
+K'o se olugboran be.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `'Tori On je awose wa,
+A ma dagba bi awa;
+O kere ko le da nkan se,
+A ma sokun bi awa;
+O si le ba wa daro,
+O le ba wa yo pelu.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Ao f'oju wa ri nikehin,
+Ni agbara ife Re;
+Nitori omo rere yi,
+Ni Oluwa wa l'orun;
+O nto awa omo Re,
+S'ona ibiti On lo.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Ki se ni ibuje eran;
+Nibiti malu njeun,
+L'awa o ri, sugbon l'orun,
+Lowo otun Olorun;
+'Gba won 'mo Re b'irawo;
+Ba wa n'nu aso ala.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
 // HYMN 718 — ENGLISH
 {
     name: "718",
@@ -2315,6 +3473,215 @@ Y'o je t'emi t'emi titi lae.`
 Ona t'O la l'emi o rin,
 Ona t'O la l'emi o rin,
 Em'o tele, tele titi lae.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 859 — ENGLISH
+{
+    name: "859",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `PEACE BE STILL
+8.7.9.7.8.6.10.7. & Ref
+And He arose, and rebuked the wind.
+Mk. 4:39
+
+Master, the tempest is raging`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Master, the tempest is raging!
+The billows are tossing high!
+The sky is o'ershadowed with blackness,
+No shelter or help is nigh:
+Carest Thou not that we perish?
+How canst thou lie asleep,
+When each moment so madly is threatening;
+A grave in the angry deep?`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `The winds and the waves shall obey My will;
+Peace, Be still!
+Whether the wrath of the storm-tossed sea;
+Or demons, or men, or whatever it be,
+No waters can swallow the ship where lies,
+The Master of ocean, and earth, and skies,
+They all shall sweetly obey thy will;
+Peace, peace, be still!
+They all shall sweetly obey thy will;
+Peace, peace, be still!`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Master, with anguish of spirit,
+I bow in my grief today;
+The depths of my sad heart are troubled;
+Oh, waken and save, I pray!
+Torrents of sin and of anguish;
+Sweep o'er my sinking soul;
+And I perish! I perish! dear Master:
+Oh hasten, and take control.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `The winds and the waves shall obey My will;
+Peace, Be still!
+Whether the wrath of the storm-tossed sea;
+Or demons, or men, or whatever it be,
+No waters can swallow the ship where lies,
+The Master of ocean, and earth, and skies,
+They all shall sweetly obey thy will;
+Peace, peace, be still!
+They all shall sweetly obey thy will;
+Peace, peace, be still!`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Master, the terror is over.
+The elements sweetly rest;
+Earth's sun in the calm lake is mirrored,
+And heaven's within my breast;
+Linger, O blessed Redeemer,
+Leave me alone no more;
+And with joy I shall make the blest harbour,
+And rest on the blissful shore.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `The winds and the waves shall obey My will;
+Peace, Be still!
+Whether the wrath of the storm-tossed sea;
+Or demons, or men, or whatever it be,
+No waters can swallow the ship where lies,
+The Master of ocean, and earth, and skies,
+They all shall sweetly obey thy will;
+Peace, peace, be still!
+They all shall sweetly obey thy will;
+Peace, peace, be still!`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 859 — YORUBA
+{
+    name: "859",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `8.7.9.7.8.6.10.7. & Ref.
+O si ji, O ba afefe na wi.
+Mk. 4:39.
+
+Oluwa, iji nja kikan`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Oluwa, iji nja kikan,
+Igbi omi nru s'oke;
+Oju orun pelu su dudu,
+'Ranlowo ko si n'tosi;
+'Wo ko bere, bi a segbe?
+'Wo y'o ha se le sun;
+'Gbati 'seju kokan d'eru ba wa,
+Pe omi n'iboji wa.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Afefe at'igbi y'oje fe mi;
+Dakeje:
+Ibase 'binu riru okun,
+Ibase esu tabi ohunkohun,
+Ko si omi t'o le ri oko na,
+Ti Oluwa orun at'aye wa;
+Won y'o f'inu didun se fe mi,
+Dake je, Dake Je;
+Won y'o f'inu didun se 'fe Mi,
+Dake je.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Oluwa, pel'edun emi,
+Mo teriba n'ironu;
+Inu okan mi ko ni 'simi,
+A! ji k'O gba mi, mo be;
+Igbi ese on binuje,
+Bo okan mi mole;
+Mo segbe, Oluwa mi mo segbe,
+A! yara k'O si gba mi.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Afefe at'igbi y'oje fe mi;
+Dakeje:
+Ibase 'binu riru okun,
+Ibase esu tabi ohunkohun,
+Ko si omi t'o le ri oko na,
+Ti Oluwa orun at'aye wa;
+Won y'o f'inu didun se fe mi,
+Dake je, Dake Je;
+Won y'o f'inu didun se 'fe Mi,
+Dake je.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Oluwa, eru ti koju;
+Idakeje si ti de,
+Orun f'oju han nin' ndagun;
+Orun si wa l'aya mi;
+Duro Olurapada mi,
+Ma fi mi sile mo;
+Pe l'ayo, uno d'ebute ibukun;
+Uno simi l'ebute na.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Afefe at'igbi y'oje fe mi;
+Dakeje:
+Ibase 'binu riru okun,
+Ibase esu tabi ohunkohun,
+Ko si omi t'o le ri oko na,
+Ti Oluwa orun at'aye wa;
+Won y'o f'inu didun se fe mi,
+Dake je, Dake Je;
+Won y'o f'inu didun se 'fe Mi,
+Dake je.`
         },
 
         {
