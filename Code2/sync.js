@@ -22,10 +22,7 @@ if (data.mode === "scrolling") {
 }
 
 if (data.lyrics) {
-    if (lyrics.textContent !== data.lyrics) {
-        lyrics.textContent = data.lyrics;
-        fitLyrics();
-    }
+    setProjectedLyrics(data.lyrics);
 }
             
         } catch (error) {

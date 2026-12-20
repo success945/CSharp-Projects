@@ -10,45 +10,20 @@ const anthemFolders = [
     items: [
         {
             title: "Verse 1",
-            lyrics: `As the deer pants for the water
-So my soul longs after You
-You alone are my heart's desire
-And I long to worship You`
-        },
-        {
-            title: "Chorus 1",
-            lyrics: `You alone are my strength, my shield
-To You alone may my spirit yield
-You alone are my heart's desire
-And I long to worship You`
+            lyrics: `Anywhere your Name is glorified
+That’s where I wanna be
+Anything that gives You glory
+That’s what I wanna do`
         },
         {
             title: "Verse 2",
-            lyrics: `You're my friend and You are my brother
-Even though You are a King
-I love You more than any other
-So much more than anything`
-        },
-        {
-            title: "Chorus 2",
-            lyrics: `You alone are my strength, my shield
-To You alone may my spirit yield
-You alone are my heart's desire
-And I long to worship You`
-        },
-        {
-            title: "Verse 3",
-            lyrics: `I want You more than gold or silver
-Only You can satisfy
-You alone are the real joy giver
-And the apple of my eye`
-        },
-        {
-            title: "Chorus 3",
-            lyrics: `You alone are my strength, my shield
-To You alone may my spirit yield
-You alone are my heart's desire
-And I long to worship You`
+            lyrics: `Jesu oh, Jesu
+Jesu oh, Jesu
+Oloruko Aperire, Jesu
+Oloruko Aperire, Jesu
+
+[[highlight:Oloruko Aperire]] means:
+[[highlight:The One whose name opens the way to good things]]`
         }
     ]
 },

@@ -95,7 +95,7 @@ folderButton.textContent =
 
             const verseLyrics = document.createElement("p");
 
-            verseLyrics.textContent = item.lyrics;
+            renderHighlightedLyrics(verseLyrics, item.lyrics);
             verseLyrics.style.whiteSpace = "pre-line";
             verseLyrics.style.lineHeight = "1.6";
 

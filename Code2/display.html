@@ -91,6 +91,7 @@
 
     </div>
 
+    <script src="lyrics-format.js?v=20261220-1"></script>
     <script>
         const lyrics =
             document.getElementById("lyrics");
@@ -125,11 +126,20 @@ function applyDisplayMode() {
         return;
     }
 
-    lyrics.textContent = text;
-
-    fitLyrics();
+    setProjectedLyrics(text);
 }
 
+
+// Compare the original text, not its rendered (marker-free) contents.
+let projectedLyricsText;
+
+function setProjectedLyrics(text) {
+    if (projectedLyricsText !== text) {
+        renderHighlightedLyrics(lyrics, text);
+        projectedLyricsText = text;
+        fitLyrics();
+    }
+}
 
 function fitLyrics() {
 
@@ -170,6 +180,6 @@ function fitLyrics() {
 });
     </script>
 
-    <script src="sync.js"></script>
+    <script src="sync.js?v=20261220-1"></script>
 </body>
 </html>
