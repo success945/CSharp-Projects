@@ -29,6 +29,163 @@ Oloruko Aperire, Jesu
 },
 
 
+// CHRISTMAS EVE
+{
+    name: "eve",
+    language: "English, Yoruba & Spanish",
+    items: [
+        {
+            title: "Verse 1 — Silent Night",
+            lyrics: `Silent night, holy night,
+All is calm, all is bright;
+'Round yon Virgin, Mother and Child,
+Holy Infant so tender and mild,
+Sleep in heavenly peace,
+Sleep in heavenly peace.`
+        },
+
+        {
+            title: "Verse 2 — Ẹ Lu Agogo",
+            lyrics: `Ẹ lu agogo, Ẹ lu agogo,
+Ẹ lu agogo, Ẹ lu agogo,
+Ẹ lu agogo, Ẹ lu agogo,
+Ẹ lu agogo, Olùgbàlà dé o,
+Ẹ lu agogo.`
+        },
+
+        {
+            title: "Verse 3 — Ding Dong! Merrily on High",
+            lyrics: `Ding dong! Merrily on high,
+In heav'n the bells are ringing;
+Ding dong! Verily the sky
+Is riv'n with angel singing.
+
+Gloria, Hosanna in excelsis!
+Gloria, Hosanna in excelsis!`
+        },
+
+        {
+            title: "Verse 4 — Hark! The Herald Angels Sing",
+            lyrics: `Hark! The herald angels sing,
+Glory to the new-born King!
+Peace on earth, and mercy mild,
+God and sinners reconciled.
+Joyful, all ye nations, rise,
+Join the triumph of the skies,
+With the angelic host proclaim,
+Christ is born in Bethlehem.
+Hark! The herald angels sing,
+Glory to the new-born King!`
+        },
+
+        {
+            title: "Verse 5 — Kérésìmesì",
+            lyrics: `Kérésìmesì,
+Kérésìmesì dé,
+Kérésìmesì dé,
+A bí Olùgbàlà kan fún wa,
+Ní ìlú Bethlehem,
+A bí Olùgbàlà kan fún wa,
+Ẹni tí ó jọba ayé (ayérayé),
+Àwa sì ti rí ìràwọ̀ Rẹ̀ láwọ̀ sánmà,
+Àwa sì wá láti mú ẹ̀bùn,
+F'Ọba tá a bí lónìí.`
+        },
+
+        {
+            title: "Verse 6 — Mary's Boy Child",
+            lyrics: `Long time ago in Bethlehem,
+So the Holy Bible says,
+Mary's Boy Child, Jesus Christ,
+Was born on Christmas Day.
+
+Hark, now hear the angels sing,
+A new King born today,
+And man will live forevermore,
+Because of Christmas Day.`
+        },
+
+        {
+            title: "Verse 7 — Gbọ́ Ohùn Àwọn Áńgẹ́lì",
+            lyrics: `Gbọ́ ohùn àwọn áńgẹ́lì tí ń kọrin,
+Gbọ́ ohùn àwọn áńgẹ́lì tí ń kọrin.
+
+Wọ́n ń kọrin ògo, ògo;
+Wọ́n ń kọrin ògo, ògo;
+Wọ́n ń kọrin ògo, ògo;
+Wọ́n ń kọrin ògo, ògo.
+
+Gbọ́ ohùn àwọn áńgẹ́lì
+Tí ń kọrin.`
+        },
+
+        {
+            title: "Verse 8 — Once in Royal David's City",
+            lyrics: `Once in royal David's city,
+Stood a lowly cattle-shed,
+Where a mother laid her baby,
+In a manger for His bed.
+Mary was that mother mild,
+Jesus Christ her little Child.`
+        },
+
+        {
+            title: "Verse 9 — Hallelujah, Ògo Ni Fún Baba",
+            lyrics: `Hallelujah, ògo ni fún Baba,
+Màá fi ijó, ìlù yìn Ọlọ́run wa,
+Alààyè ni yóò yìn Ọ́ bí ó ti yẹ,
+Hallelujah, ògo ni fún Baba.`
+        },
+
+        {
+            title: "Verse 10 — O Come, All Ye Faithful",
+            lyrics: `O come, all ye faithful,
+Joyful and triumphant,
+Come ye, O come ye to Bethlehem;
+Come and behold Him,
+Born the King of angels.`
+        },
+
+        {
+            title: "Verse 11 — Joy to the World",
+            lyrics: `Joy to the world! The Lord is come;
+Let earth receive her King;
+Let every heart prepare Him room,
+And heaven and nature sing,
+And heaven and nature sing,
+And heav'n, and heav'n and nature sing.`
+        },
+
+        {
+            title: "Verse 12 — We Wish You a Merry Christmas",
+            lyrics: `We wish you a Merry Christmas,
+We wish you a Merry Christmas,
+We wish you a Merry Christmas,
+And a Happy New Year.`
+        },
+
+        {
+            title: "Verse 13 — Ẹ Kú Ọdún O",
+            lyrics: `Ẹ kú ọdún o,
+Ẹ kú ọdún o,
+Ẹ kú ọdún o,
+Ọdún á yẹ fún gbogbo wa o.`
+        },
+
+        {
+            title: "Verse 14 — Feliz Navidad",
+            lyrics: `I wanna wish you a Merry Christmas,
+I wanna wish you a Merry Christmas,
+I wanna wish you a Merry Christmas.
+
+Feliz Navidad,
+Feliz Navidad,
+Feliz Navidad,
+Próspero año y felicidad.`
+        }
+    ]
+},
+
     // ==========================================
     // SECTION 2: WATCHWORD & SLOGAN
     // ==========================================
