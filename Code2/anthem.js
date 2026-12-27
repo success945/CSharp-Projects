@@ -201,6 +201,97 @@ Próspero año y felicidad.`
     ]
 },
 
+// THE FIRST NOEL
+{
+    name: "noel",
+    language: "English",
+    items: [
+        {
+            title: "Verse 1",
+            lyrics: `The first Noel, the angel did say,
+Was to certain poor shepherds in fields as they lay;
+In fields where they lay keeping their sheep,
+On a cold winter's night that was so deep.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `They looked up and saw a star,
+Shining in the east beyond them far;
+And to the earth it gave great light,
+And so it continued both day and night.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `And by the light of that same star,
+Three wise men came from country far;
+To seek for a King was their intent,
+And to follow the star wherever it went.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `This star drew nigh to the northwest,
+O'er Bethlehem it took its rest;
+And there it did both stop and stay,
+Right over the place where Jesus lay.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Then entered in those wise men three,
+Full reverently upon their knee;
+And offered there in His presence,
+Their gold, and myrrh, and frankincense.`
+        },
+
+        {
+            title: "Chorus 5",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Then let us all with one accord,
+Sing praises to our heavenly Lord;
+That hath made heaven and earth of naught,
+And with His blood mankind hath bought.`
+        },
+
+        {
+            title: "Chorus 6",
+            lyrics: `Noel, Noel, Noel, Noel,
+Born is the King of Israel!`
+        }
+    ]
+},
+
     // ==========================================
     // SECTION 2: WATCHWORD & SLOGAN
     // ==========================================
