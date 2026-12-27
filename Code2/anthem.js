@@ -10,20 +10,35 @@ const anthemFolders = [
     items: [
         {
             title: "Verse 1",
-            lyrics: `Anywhere your Name is glorified
-That’s where I wanna be
-Anything that gives You glory
-That’s what I wanna do`
+            lyrics: `Glory to God in the highest
+Glory to God in the highest
+Halleluyah, Halleluyah
+Glory to God in the highest
+Halleluyah`
         },
         {
             title: "Verse 2",
-            lyrics: `Jesu oh, Jesu
-Jesu oh, Jesu
-Oloruko Aperire, Jesu
-Oloruko Aperire, Jesu
-
-[[highlight:Oloruko Aperire]] means:
-[[highlight:The One whose name opens the way to good things]]`
+            lyrics: `You are the Light in the darkness
+You are the Light in the darkness
+Halleluyah, Halleluyah
+You are the Light in the darkness
+Halleluyah`
+        },
+        {
+            title: "Verse 3",
+            lyrics: `You bring beauty out of ashes
+You bring beauty out of ashes
+Halleluyah, Halleluyah
+You bring beauty out of ashes
+Halleluyah`
+        },
+        {
+            title: "Verse 4",
+            lyrics: `You are the fourth man in the fire
+You are the fourth man in the fire
+Halleluyah, Halleluyah
+You are the fourth man in the fire
+Halleluyah`
         }
     ]
 },
