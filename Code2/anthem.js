@@ -1657,6 +1657,170 @@ Olorun Olotito.`
 },
 
     // ==========================================
+// HYMN 93 — ENGLISH
+// ==========================================
+{
+    name: "93",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `TO GOD BE THE GLORY 11.11.11.11. & Ref.
+
+Give unto the Lord the glory.
+Ps. 29:2
+
+To God be the glory, great things He hath done`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `To God be the glory, great things He hath done,
+So loved He the world that He gave us His Son,
+Who yielded His life an atonement for sin,
+And opened the life-gate that all may go in.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Praise the Lord! Praise the Lord!
+Let the earth hear His voice!
+Praise the Lord! Praise the Lord!
+Let the people rejoice!
+O come to the Father, through Jesus the Son;
+And give Him the glory! Great things He hath done!`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `O perfect redemption, the purchase of blood,
+To every believer the promise of God;
+The vilest offender who truly believes,
+That moment from Jesus a pardon receives.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Praise the Lord! Praise the Lord!
+Let the earth hear His voice!
+Praise the Lord! Praise the Lord!
+Let the people rejoice!
+O come to the Father, through Jesus the Son;
+And give Him the glory! Great things He hath done!`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Great things He hath taught us, great things He hath done,
+And great our rejoicing through Jesus the Son;
+But purer, and higher, and greater will be
+Our wonder, our transport when Jesus we see.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Praise the Lord! Praise the Lord!
+Let the earth hear His voice!
+Praise the Lord! Praise the Lord!
+Let the people rejoice!
+O come to the Father, through Jesus the Son;
+And give Him the glory! Great things He hath done!`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 93 — YORUBA
+// ==========================================
+{
+    name: "93",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `11.11.11.11. & Ref.
+
+E fi ogo fun Oluwa.
+OD. 29:2.
+
+Ogo ni f'Oluwa to se ohun nla`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Ogo ni f'Oluwa to se ohun nla,
+Ife lo mu k'O fun wa ni Omo Re,
+Enit'O f'emi Re lele f'ese wa,
+T'o si silekun iye sile fun wa.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Yin Oluwa, Yin Oluwa,
+F'iyin fun Oluwa,
+Yin Oluwa, Yin Oluwa,
+E yo niwaju Re,
+Ka to Baba wa lo l'Oruko Jesu,
+Je k'a jo f'ogo fun Onise-'yanu.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Irapada kikun ti eje Re ra,
+F'enikeni t'o gba ileri Re gbo,
+Enit'o buruju b'o ba le gbagbo,
+Lojukanna y'o ri idariji gba.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Yin Oluwa, Yin Oluwa,
+F'iyin fun Oluwa,
+Yin Oluwa, Yin Oluwa,
+E yo niwaju Re,
+Ka to Baba wa lo l'Oruko Jesu,
+Je k'a jo f'ogo fun Onise-'yanu.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `O s'ohun nla fun wa, O da wa l'ola,
+Ayo wa di kikun ninu Omo Re,
+Ogo ati ewa irapada yi,
+Y'o ya wa lenu 'gbat'a ba ri Jesu.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Yin Oluwa, Yin Oluwa,
+F'iyin fun Oluwa,
+Yin Oluwa, Yin Oluwa,
+E yo niwaju Re,
+Ka to Baba wa lo l'Oruko Jesu,
+Je k'a jo f'ogo fun Onise-'yanu.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
 // HYMN 150 — ENGLISH
 {
     name: "150",
@@ -2644,6 +2808,158 @@ Won o ma korin titi.`
     ]
 },
 
+// HYMN 176 — ENGLISH
+// ==========================================
+{
+    name: "176",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `ST. ANNE C.M.
+
+Lord, Thou hast been our dwelling place in all generations.
+Ps. 90:1
+
+O God, our help in ages past`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `O God, our help in ages past,
+Our hope for years to come,
+Our shelter from the stormy blast,
+And our eternal home.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Under the shadow of Thy throne,
+Still may we dwell secure;
+Sufficient is Thine arm alone,
+And our defence is sure.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Before the hills in order stood,
+Or earth received her frame,
+From everlasting Thou art God,
+To endless years the same.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `A thousand ages in Thy sight
+Are like an evening gone,
+Short as the watch that ends the night
+Before the rising sun.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Time, like an ever-rolling stream,
+Bears all its sons away;
+They fly forgotten, as a dream
+Dies at the opening day.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `O God, our help in ages past,
+Our hope for years to come,
+Be Thou our guard while life shall last,
+And our perpetual home.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 176 — YORUBA
+// ==========================================
+{
+    name: "176",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `C.M.
+
+Oluwa, Iwo li o ti nse ibujoko wa lati irandiran.
+OD. 90:1.
+
+Olorun t'odun t'o koja`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Olorun t'odun t'o koja,
+Iret' eyi ti mbo;
+Ib'isadi wa ni iji,
+At'ile wa laelae.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `L'abe ojiji ite Re,
+L'awon eniyan Re ngbe,
+Tito l'apa Re nikanso,
+Abo wa si daju.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `K'awon oke k'o to duro,
+Tabi k'a to d'aye,
+Laelae Iwo ni Olorun,
+Bakanna, l'ailopin!`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Egberun odun l'oju Re,
+Bi ale kan l'o ri;
+B'iso kan l'afemojumo,
+Ki orun k'o to la.`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Ojo wa bi odo sisan,
+Opo l'o si ngbe lo;
+Won nlo, won di eni 'gbagbe,
+Bi ala ti a nro.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 6",
+            lyrics: `Olorun t'odun t'o koja,
+Iret' eyi ti mbo,
+Ma s'abo wa 'gba 'yonu de,
+At'ile wa laelae.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
 // HYMN 242 — ENGLISH
 // ==========================================
 
@@ -3180,6 +3496,207 @@ Y'O je t'emi loni, titi lae.`
     ]
 },
     // ==========================================
+// HYMN 432 — ENGLISH
+// ==========================================
+{
+    name: "432",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `6.6.6.6.8.8.
+
+He hath sent me to proclaim liberty to the captives.
+Isa. 61:1
+
+Blow ye the trumpet, blow!`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Blow ye the trumpet, blow!
+The gladly solemn sound;
+Let all the nations know,
+To earth's remotest bound:`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `The year of jubilee is come!
+The year of jubilee is come!
+Return, ye ransomed sinners, home.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Extol the Lamb of God,
+The sin-atoning Lamb;
+Redemption by His blood,
+Throughout the lands proclaim.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `The year of jubilee is come!
+The year of jubilee is come!
+Return, ye ransomed sinners, home.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Ye who have sold for naught
+Your heritage above,
+Shall have it back unbought,
+The gift of Jesus' love.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `The year of jubilee is come!
+The year of jubilee is come!
+Return, ye ransomed sinners, home.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Jesus, our great High Priest,
+Hath full atonement made;
+Ye weary spirits, rest;
+Ye mournful souls, be glad.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `The year of jubilee is come!
+The year of jubilee is come!
+Return, ye ransomed sinners, home.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Hearts that are weary, come,
+Rest on the Saviour's breast;
+Inconsolable heart, come,
+Be cheerful and rejoice.`
+        },
+
+        {
+            title: "Chorus 5",
+            lyrics: `The year of jubilee is come!
+The year of jubilee is come!
+Return, ye ransomed sinners, home.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 432 — YORUBA
+// ==========================================
+{
+    name: "432",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `6.6.6.6.8.8.
+
+O ti ran mi lati kede idasile fun awon igbekun.
+Isa. 61:1.
+
+E fun 'pe na kikan`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `E fun 'pe na kikan,
+Ipe ihinrere;
+K'o dun jake jado,
+L'eti gbogbo eda:`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Odun idasile ti de,
+Pada elese, e pada.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Jesu Alufa wa,
+Ti s'etu lasepe;
+Alare, e simi,
+Asofo, tujuka.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Odun idasile ti de,
+Pada elese, e pada.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Fun 'pe t'od'agutan,
+T'a ti pa s'etutu;
+Je ki agbaye mo,
+Agbara eje Re.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Odun idasile ti de,
+Pada elese, e pada.`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Eyin eru ese,
+E so 'ra yin d'omo;
+Lowo Kristi Jesu,
+E gb'ominira yin.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Odun idasile ti de,
+Pada elese, e pada.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 5",
+            lyrics: `Gbo 'pe ihinrere,
+Ihin ore-ofe;
+A gba yin low'aye,
+E wa 'waju Jesu.`
+        },
+
+        {
+            title: "Chorus 5",
+            lyrics: `Odun idasile ti de,
+Pada elese, e pada.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
 // HYMN 503 — ENGLISH
 // ==========================================
 
@@ -3530,6 +4047,190 @@ L'awa o ri, sugbon l'orun,
 Lowo otun Olorun;
 'Gba won 'mo Re b'irawo;
 Ba wa n'nu aso ala.`
+        },
+
+        {
+            title: "Amin",
+            lyrics: `Amin.`
+        }
+    ]
+},
+
+// HYMN 656 — ENGLISH
+// ==========================================
+{
+    name: "656",
+    language: "English",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `SHOWERS OF BLESSING 8.7.8.7. & Ref.
+
+There shall be showers of blessing.
+Ezek. 34:26
+
+There shall be showers of blessing`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `There shall be showers of blessing,
+This is the promise of love;
+There shall be seasons refreshing,
+Sent from the Saviour above.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Showers of blessing,
+Showers of blessing we need;
+Mercy drops round us are falling,
+But for the showers we plead.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `There shall be showers of blessing,
+Precious reviving again;
+Over the hills and the valleys,
+Sound of abundance of rain.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Showers of blessing,
+Showers of blessing we need;
+Mercy drops round us are falling,
+But for the showers we plead.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `There shall be showers of blessing,
+Send them upon us, O Lord!
+Grant to us now a refreshing;
+Come, and now honour Thy word.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Showers of blessing,
+Showers of blessing we need;
+Mercy drops round us are falling,
+But for the showers we plead.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `There shall be showers of blessing,
+Oh, that today they might fall,
+Now as to God we're confessing,
+Now as on Jesus we call.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Showers of blessing,
+Showers of blessing we need;
+Mercy drops round us are falling,
+But for the showers we plead.`
+        },
+
+        {
+            title: "Amen",
+            lyrics: `Amen.`
+        }
+    ]
+},
+
+// HYMN 656 — YORUBA
+// ==========================================
+{
+    name: "656",
+    language: "Yoruba",
+    items: [
+        {
+            title: "Introduction",
+            lyrics: `8.7.8.7. & Ref.
+
+Ojo ibukun yio si ro.
+Esek. 34:26.
+
+Ojo ibukun y'o si ro`
+        },
+
+        {
+            title: "Verse 1",
+            lyrics: `Ojo ibukun y'o si ro,
+Ileri ife l'eyi;
+A o ni itura didun,
+Lat'odo Olugbala.`
+        },
+
+        {
+            title: "Chorus 1",
+            lyrics: `Ojo ibukun,
+Ojo ibukun l'a nfe,
+Iri anu nse yi wa ka,
+Sugbon ojo l'a ntoro.`
+        },
+
+        {
+            title: "Verse 2",
+            lyrics: `Ojo ibukun y'o si ro,
+Isoji iyebiye;
+L'ori oke on petele,
+Iro opo ojo mbo.`
+        },
+
+        {
+            title: "Chorus 2",
+            lyrics: `Ojo ibukun,
+Ojo ibukun l'a nfe,
+Iri anu nse yi wa ka,
+Sugbon ojo l'a ntoro.`
+        },
+
+        {
+            title: "Verse 3",
+            lyrics: `Ojo ibukun y'o si ro,
+Ran won si wa, Oluwa;
+Fun wa ni itura didun,
+Wa f'ola fun oro Re.`
+        },
+
+        {
+            title: "Chorus 3",
+            lyrics: `Ojo ibukun,
+Ojo ibukun l'a nfe,
+Iri anu nse yi wa ka,
+Sugbon ojo l'a ntoro.`
+        },
+
+        {
+            title: "Interlude",
+            lyrics: `Interlude`
+        },
+
+        {
+            title: "Verse 4",
+            lyrics: `Ojo ibukun y'o si ro,
+Iba je le ro loni!
+B'a ti njewo f'Olorun wa,
+T'a npe oruko Jesu.`
+        },
+
+        {
+            title: "Chorus 4",
+            lyrics: `Ojo ibukun,
+Ojo ibukun l'a nfe,
+Iri anu nse yi wa ka,
+Sugbon ojo l'a ntoro.`
         },
 
         {
