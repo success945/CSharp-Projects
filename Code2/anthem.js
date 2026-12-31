@@ -73,6 +73,15 @@ I'm so glad you found me worthy
 I can see, I can tell
 And I know it's Your Grace
 All my days I'll sing Your praise`
+        },
+        {
+            title: "Verse 9",
+            lyrics: `Grace found me
+Grace saved me
+Grace made me who I am
+Grace redeemed me
+Grace sustains me
+Grace made me who I am`
         }
     ]
 },
