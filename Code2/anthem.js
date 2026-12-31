@@ -59,6 +59,13 @@ All my days I will sing Your praise`
         },
         {
             title: "Verse 7",
+            lyrics: `My heart, my heart is full of gratitude
+To You (to You) and no one else but You
+Lord, I'm here (Lord, I'm here) only by Your grace (only by Your grace)
+Thank You, Jesus (thank You, Jesus) for not giving up on me`
+        },
+        {
+            title: "Verse 8",
             lyrics: `Eze Ebube
 See how far You've brought me
 Eze Ebube
