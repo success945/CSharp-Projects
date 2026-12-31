@@ -39,6 +39,33 @@ You are the fourth man in the fire
 Halleluyah, Halleluyah
 You are the fourth man in the fire
 Halleluyah`
+        },
+        {
+            title: "Verse 5",
+            lyrics: `More than my mouth can testify
+More than my mind can comprehend
+See, I've seen the wonders of Your grace
+I'm so sure this is not the end`
+        },
+        {
+            title: "Verse 6",
+            lyrics: `Oh-oh-oh-oh, Eze Ebube
+See how far You've brought me
+Eze Ebube
+I'm so glad You found me worthy
+I can see, I can tell
+And I know it's Your grace
+All my days I will sing Your praise`
+        },
+        {
+            title: "Verse 7",
+            lyrics: `Eze Ebube
+See how far You've brought me
+Eze Ebube
+I'm so glad you found me worthy
+I can see, I can tell
+And I know it's Your Grace
+All my days I'll sing Your praise`
         }
     ]
 },
